@@ -12,7 +12,7 @@ node_modules/
 .idea/
 node_modules/
 publish/
-dist/
+/dist/
 __pycache__/
 *.user
 *.suo
@@ -43,3 +43,4 @@ appsettings.*.local.json
 *.zip
 .DS_Store
 Thumbs.db
+
