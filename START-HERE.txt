@@ -1,0 +1,10 @@
+Zannah Stores source code backup
+
+1. Install Node.js 24 or later.
+2. Double-click Start-Website.cmd. Keep its window open.
+3. Open http://localhost:3000 in your browser.
+
+The original working website and private customer/order database remain in:
+C:\Users\HP\.codex\.chatgpt-projects\g-p-6ab4f1fa6a2c8191bb0d76e46d09a0c4
+
+This code backup excludes private database files and API secrets. Running this copy creates a new empty store database. To continue using existing orders, run Start-Website.cmd in the original folder.

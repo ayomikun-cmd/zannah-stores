@@ -1,0 +1,97 @@
+/* Zannah Stores: UX improvements. Loaded after theme.css so these rules win. */
+
+/* Loading skeleton while the catalogue loads */
+.product-card.skeleton{pointer-events:none;min-height:300px}
+.sk-img,.sk-line{background:linear-gradient(90deg,#e8ede2 25%,#f3f6ef 50%,#e8ede2 75%);background-size:200% 100%;animation:zs-shimmer 1.2s linear infinite;border-radius:8px}
+.sk-img{height:180px;margin:14px}.sk-line{height:14px;margin:12px 16px}.sk-line.short{width:45%}
+@keyframes zs-shimmer{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){.sk-img,.sk-line{animation:none}}
+html[data-theme=dark] .sk-img,html[data-theme=dark] .sk-line{background:#26302a}
+.noscript{margin:0;padding:14px 5%;text-align:center;background:#fff2d8;color:#5b471c;font-size:14px}
+
+/* Checkout: grouped radio choices */
+.plain-fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}
+.plain-fieldset legend{font-weight:700;font-size:16px;padding:0;margin-bottom:8px}
+
+/* Order confirmation */
+.order-success{text-align:center;padding:8px 4px}
+.success-mark{width:56px;height:56px;border-radius:50%;background:#e5f0df;color:#2f6b3f;font-size:30px;display:grid;place-items:center;margin:4px auto 14px}
+.order-ref{display:flex;flex-direction:column;gap:4px;margin:14px auto;padding:12px 16px;border:1px dashed #77925e;border-radius:10px;max-width:320px;font-size:13px;color:#4d5c47}
+.order-ref strong{font-size:22px;letter-spacing:1.5px;color:#1b4332;font-family:ui-monospace,Menlo,Consolas,monospace}
+.success-actions{display:grid;gap:10px;margin:18px 0 10px}
+.success-actions .button{justify-content:center;text-align:center}
+html[data-theme=dark] .success-mark{background:#2c4733;color:#d0e7c6}
+html[data-theme=dark] .order-ref{color:#b6c7b9;border-color:#5a705f}
+html[data-theme=dark] .order-ref strong{color:#b4d99e}
+
+/* Order tracking and last-order reminder */
+#track-dialog{width:min(520px,94vw)}
+.track-card{border:1px solid var(--line,#e1e7da);border-radius:10px;padding:16px;margin-top:16px}
+.track-card .order-ref{margin-top:0}
+.last-order-banner{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:center;padding:10px 5%;background:#eef3e7;color:#21442c;font-size:14px}
+html[data-theme=dark] .last-order-banner{background:#26362b;color:#e6eee8}
+
+/* Account page: show the whole pack photo instead of cropping it */
+.auth-story img{object-fit:contain;background:#fff;padding:14px;box-sizing:border-box}
+
+/* Easier tapping on phones and tablets */
+@media(pointer:coarse){
+ .add,.close,.table-button,.cart-button,.password-toggle,.theme-toggle{min-width:44px;min-height:44px}
+ .text-link{display:inline-block;padding:8px 0}
+}
+/* 16px inputs stop iPhones zooming the page when a field is tapped */
+@media(max-width:720px){input,select,textarea{font-size:16px}}
+
+/* Minimum readable text sizes (raised from 6-10px) */
+.quick-card small{font-size:12px}
+.cart-button span{font-size:12px}
+.tiny{font-size:12px}
+.eyebrow{font-size:11px}
+.hero-foot{font-size:12px}
+.art-caption{font-size:11px}
+.delivery-note small{font-size:12px}
+.art-bottom{font-size:11px}
+.benefits small{font-size:12px}
+.category-tile p{font-size:12px}
+.category-tile span{font-size:12px}
+.filter-selects label{font-size:12px}
+.badge{font-size:12px}
+.product-brand{font-size:11px}
+.product-unit{font-size:12px}
+.price small{font-size:12px}
+.wholesale .eyebrow{font-size:12px}
+.map-wrap small{font-size:12px}
+.footer-brand p{font-size:12px}
+.footer-bottom{font-size:12px}
+.remove{font-size:12px}
+.stock{font-size:12px}
+.portal{font-size:12px}
+.announcement{font-size:12px}
+.brand-sub{font-size:12px}
+.hero .eyebrow{font-size:11px}
+.benefits strong{font-size:12px}
+.section-heading .text-link{font-size:12px}
+.tabs button{font-size:12px}
+.filter-selects select{font-size:12px}
+.price-note{font-size:12px}
+footer>div:nth-child(2){font-size:12px}
+.signup-link{font-size:12px}
+.availability-bar{font-size:12px}
+.quick-card .availability-bar{font-size:12px}
+.side-nav small{font-size:11px}
+.side-nav .side-note{font-size:12px}
+.stat small{font-size:12px}
+.data-table th{font-size:11px}
+.data-table td small{font-size:12px}
+.pill{font-size:12px}
+.upload-zone input{font-size:12px}
+.bulk-rows label{font-size:12px}
+.customer-order small{font-size:12px}
+.customer-order .order-number{font-size:12px}
+.small-muted{font-size:12px}
+.version-note{font-size:12px}
+.workspace-header .header-links{font-size:12px}
+.dashboard-heading .button{font-size:12px}
+.account-shortcut{font-size:12px}
+.photo-pending span{font-size:11px}
+.cart-item .photo-pending strong{font-size:12px}

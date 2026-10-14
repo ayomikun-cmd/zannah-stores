@@ -1,0 +1,13 @@
+{
+  "name": "zannah-stores",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test --test-isolation=none commerce.test.mjs persistence.test.mjs workflow.test.mjs customer-services.test.mjs social-auth.test.mjs reports.test.mjs operations.test.mjs finance.test.mjs track.test.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

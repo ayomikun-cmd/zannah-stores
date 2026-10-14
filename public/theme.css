@@ -1,0 +1,51 @@
+.theme-toggle{border:1px solid var(--line);border-radius:7px;padding:9px 11px;min-height:40px;font-size:11px;white-space:nowrap;flex-shrink:0}header{flex-wrap:wrap}.theme-toggle:focus-visible{outline:3px solid #8bab60;outline-offset:3px}
+html[data-theme=dark]{color-scheme:dark;--ink:#e6eee8;--muted:#b0bdb4;--line:#3b5043;--cream:#202e26}
+html[data-theme=dark] body,html[data-theme=dark] body.workspace{background:#131e18;color:var(--ink)}
+html[data-theme=dark] :is(header,.workspace-header,.panel,.stat,.auth-wrap,.side-nav,dialog,.product-card,.suggestions,.floating-cart){background:#1d2a22;color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(input,select,textarea,.search-wrap input,form input:not([type=radio]),form select,form textarea){background:#152119;color:var(--ink);border-color:#49604f}
+html[data-theme=dark] :is(.hero,.service-grid article,.quick-card,.empty,.empty-panel,.profile-note,.account-banner,.upload-zone,.contact-bar,footer,.stat:first-child,.tabs button,.category-tile,.social-button){background:#26362b;color:var(--ink);border-color:var(--line)}
+html[data-theme=dark] :is(.hero-copy p,.hero-foot,.price-note,.product-unit,.product-brand,.quick-card small,.price small,.visit p,.form-help,.panel p,.small-muted,.stat small,.data-table th,.data-table td small,.dashboard-heading p,.side-nav a,.side-nav button,.auth-tabs button,.category-tile p,.version-note,.pack-count){color:#b6c7b9}
+html[data-theme=dark] :is(.brand,.text-link,.contact-link,.table-button,.footer-brand strong,.password-toggle,.account-banner a,.account-shortcut,.auth-tabs button.active){color:#b4d99e}
+html[data-theme=dark] :is(.primary,.side-nav .active,.tabs button.active,.floating,.floating-cart b){background:#285b40;color:#fff}
+html[data-theme=dark] :is(.product-image,.detail-art,.drink-photo,.table-image,.order-lines img){background:#fff;color:#17271d}
+html[data-theme=dark] .badge{background:#f4f7ee;color:#28452c}
+html[data-theme=dark] :is(.outline,.signup-link,.customer-order,.data-table td,.data-table th,.order-lines li,.table-button,.auth-tabs){border-color:var(--line)}
+html[data-theme=dark] :is(.add,.password-toggle.revealed){background:#344c38;color:#e6eee8;border-color:#507351}
+html[data-theme=dark] .availability-bar.in{background:#244733;color:#c8edd2}html[data-theme=dark] .availability-bar.out{background:#532d29;color:#ffd3cd}html[data-theme=dark] .availability-bar.confirm{background:#493d21;color:#f4dda4}
+html[data-theme=dark] .status-message{color:#b4d99e}html[data-theme=dark] .status-message.error{color:#ffb7a9}html[data-theme=dark] input::placeholder,html[data-theme=dark] textarea::placeholder{color:#98ac9e}
+html[data-theme=dark] .brand img{background:#fff;border-radius:5px}html[data-theme=dark] .social-button.apple{background:#000;color:#fff}
+@media(max-width:720px){.theme-toggle{font-size:10px;padding:8px}.workspace-header .header-links{flex-wrap:wrap}}
+@media print{.theme-toggle{display:none!important}}
+
+/* A neutral charcoal surface system, with green reserved for actions. */
+html[data-theme=dark]{--ink:#edf1ee;--muted:#adb8b2;--line:#39433d;--cream:#232b26;--surface:#202723;--surface-raised:#29312c}
+html[data-theme=dark] body,html[data-theme=dark] body.workspace{background:#141a17}
+html[data-theme=dark] :is(header,.workspace-header,.side-nav){background:#1a211d}
+html[data-theme=dark] :is(.panel,.stat,.auth-wrap,dialog,.product-card,.suggestions,.floating-cart){background:var(--surface);box-shadow:0 6px 24px #00000018}
+html[data-theme=dark] :is(.quick-card,.service-grid article,.empty,.empty-panel,.profile-note,.account-banner,.upload-zone,.stat:first-child,.tabs button,.social-button){background:var(--surface-raised)}
+html[data-theme=dark] .contact-bar,html[data-theme=dark] footer{background:#1b241f}
+html[data-theme=dark] .hero{background:linear-gradient(130deg,#202c24,#18241d)}
+html[data-theme=dark] .hero h1{color:#f1f5ee}html[data-theme=dark] h1 em{color:#b9d594}
+html[data-theme=dark] .eyebrow{color:#a9c5ad}
+html[data-theme=dark] :is(.primary,.side-nav .active,.tabs button.active,.floating,.floating-cart b){background:#326647;color:#fff}
+html[data-theme=dark] :is(.primary:hover,.side-nav .active:hover){background:#3c7753}
+html[data-theme=dark] .product-card{border-color:#3b4840;box-shadow:0 8px 24px #0002}
+html[data-theme=dark] :is(.product-image,.detail-art){background:#f8f9f5}
+html[data-theme=dark] :is(.drink-photo,.table-image,.order-lines img){mix-blend-mode:normal;background:#fff;border-radius:6px}
+html[data-theme=dark] .product-image .drink-photo{border-radius:0;background:#f8f9f5;mix-blend-mode:multiply}
+html[data-theme=dark] .category-tile{background:#e6ece5;color:#203126}
+html[data-theme=dark] .soda-tile{background:#eee3df}html[data-theme=dark] .juice-tile{background:#eee9d7}html[data-theme=dark] .water-tile{background:#e1ebec}
+html[data-theme=dark] .category-tile p{color:#566457}
+html[data-theme=dark] .delivery-note{background:#f6f8ef;color:#223529;border-color:#fff}
+html[data-theme=dark] .delivery-note small{color:#65725e}
+html[data-theme=dark] .stock-alert{background:#3a3020;color:#f4ddb0;border-color:#796238}
+html[data-theme=dark] .stock-alert .table-button{color:#f4ddb0;border-color:#ad925f}
+html[data-theme=dark] :is(.pill,.pill.completed,.pill.paid){background:#2c4733;color:#d0e7c6}
+html[data-theme=dark] .pill.pending{background:#473a23;color:#f2d79d}
+html[data-theme=dark] :is(.pill.cancelled,.pill.out){background:#4a302d;color:#ffc5ba}
+html[data-theme=dark] .pill.out_for_delivery{background:#283d50;color:#c4def4}
+html[data-theme=dark] .side-nav :is(button,a):hover{background:#2a3930;color:#eaf2e8}
+html[data-theme=dark] .data-table tbody tr:hover{background:#29322c}
+html[data-theme=dark] :is(.signup-link,.theme-toggle){border-color:#5a705f}
+html[data-theme=dark] .theme-toggle{background:#26362b;color:#e9f3e5}
+html[data-theme=dark] .promo-bar{background:#304a33;color:#e4efdc}html[data-theme=dark] .promo-bar .promo-copy{color:#d0dfc7}
